@@ -12,7 +12,7 @@
     <artifactId>pltva-vendas</artifactId>
     <version>1.0.0-SNAPSHOT</version>
     <name>pltva-vendas</name>
-    <description>O pltva-vendas é um microserviço responsável pelo gerenciamento das vendas de veículos.</description>
+    <description>pltva-vendas é um microserviço responsável pelo gerenciamento das vendas de veículos.</description>
     <properties>
         <java.version>21</java.version>
         <skipUnitTests>false</skipUnitTests>
